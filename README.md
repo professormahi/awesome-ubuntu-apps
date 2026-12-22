@@ -2,12 +2,16 @@
 > A curated list of desktop apps for Ubuntu 22.04 that you should use
 
 # Contents [A to Z]
+- [App Launchers](#app-launchers)
 - [Editors and IDEs](#editors-and-ides)
 - [Gnome Extensions](#gnome-extensions)
 - [PDF and Document Readers](#pdf-and-document-readers)
 - [Screenshots and Screencasts](#screenshots-and-screencasts)
-- [Ulauncher Extensions](#ulauncher-extensions)
 - [Video and Image Editing](#video-and-image-editing)
+
+# App Launchers
+- [Ulauncher](https://ulauncher.io/) - A keyboard-driven Linux application launcher with fuzzy search and custom shortcuts.
+- [Vicinae](https://github.com/vicinaehq/vicinae) - A keyboard-driven launcher for opening apps, searching files, and managing clipboard history, with support for community extensions.
 
 # Editors and IDEs
 - [MarkText](https://github.com/marktext/marktext) - A simple and elegant markdown editor, available for Linux, macOS and Windows.
@@ -28,11 +32,6 @@
 # Screenshots and Screencasts
 - [Flameshot](https://flameshot.org/) - Powerful, yet simple to use open-source screenshot software.
 - [Kazam](https://github.com/henrywoo/kazam) - Linux Desktop Screen Recorder and Broadcaster
-
-# Ulauncher Extensions
-- [Fuzzy Finder](https://github.com/hillaryychan/ulauncher-fzf) - Find files and directories in Ulauncher using fzf (and fd)
-- [Remmina](https://github.com/noam09/ulauncher-remmina) - A Ulauncher extension for quick access to Remmina profiles
-- [Virtualbox](https://github.com/luispabon/ulauncher-virtualbox) - Simple Ulauncher extension to launch virtualbox vms
 
 # Video and Image Editing
 - [GIMP](https://www.gimp.org/) - A cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems.
