@@ -57,6 +57,7 @@
 # PDF and Document Readers
 - [Foliate](https://johnfactotum.github.io/foliate/) - A simple and modern eBook viewer for Linux desktops
 - [Okular](https://okular.kde.org/) - The Universal Document Viewer; Multi-platform, fast and packed with features, Okular allows you to read PDF documents, comics and EPub books, browse images, visualize Markdown documents, and much more.
+- [Paperbat](https://github.com/TargetZero1/paperbat) - A free, offline PDF editor for editing text and images, running OCR on scanned documents, and merging or splitting PDFs. Available as a `.deb` package and AppImage.
 
 # Privacy and Security
 - [Bitwarden](https://bitwarden.com/) - An open-source password manager for generating, storing, and syncing passwords across devices.
